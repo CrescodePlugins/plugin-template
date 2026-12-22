@@ -21,6 +21,7 @@
 |---|---|---|
 | 右パネルに表示 | `"panel": true` | `[{ label, value }]`（`label` は省略可） |
 | 箱に印を付ける | `"marks": [{ "id": "x", "label": "key" }]` | 関数の `id` の配列 |
+| 開け閉めできる一覧を出す | `"views": [{ "id": "x", "label": "key" }]` | `{ items: [{ id, title, note, fields: [{ key, label }], rows: [{ label, value }] }], message }`（`items` の中で必要なのは `id` と `title` だけ） |
 | ファイルを書き出す | `"exports": [{ "id": "x", "label": "key" }]` | `{ files: [{ path, content }], message }`（`message` は省略可） |
 | 設計図を変更する | `"commands": [{ "id": "x", "label": "key" }]` と `"permissions": ["edit-design"]` | 新しい `design` |
 
@@ -39,6 +40,7 @@ crescode.register({
 
 ```js
 {
+  values: {},                     // 一覧で入力された値（viewsとexportsだけ）
   language: 'ja',                 // または 'en'
   project: { name: '認証サービス' },
   design: {
@@ -59,6 +61,11 @@ crescode.register({
 ```
 
 新しい項目の `id` は `crypto.randomUUID()` で作ります。
+
+## 入力された値を保存する
+
+`fields` に書いたものは入力欄になり、入力された文字はCrescodeがプロジェクトごとに保存します。`views` と `exports` では、`values[key]` で受け取れます。
+見本は [library-versions](https://github.com/CrescodePlugins/library-versions/blob/main/README.ja.md) です。2026年12月23日以降のCrescodeが必要です。
 
 ## 決まり
 

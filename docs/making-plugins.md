@@ -21,6 +21,7 @@ Only what `plugin.json` lists is used. Each `label` is a key in `ja.json` and `e
 |---|---|---|
 | Rows in the details panel | `"panel": true` | `[{ label, value }]` (`label` is optional) |
 | Marks on functions | `"marks": [{ "id": "x", "label": "key" }]` | An array of function `id`s |
+| A list that opens | `"views": [{ "id": "x", "label": "key" }]` | `{ items: [{ id, title, note, fields: [{ key, label }], rows: [{ label, value }] }], message }` (only `id` and `title` are required in an item) |
 | File exports | `"exports": [{ "id": "x", "label": "key" }]` | `{ files: [{ path, content }], message }` (`message` is optional) |
 | Changes to the design | `"commands": [{ "id": "x", "label": "key" }]` and `"permissions": ["edit-design"]` | The new `design` |
 
@@ -39,6 +40,7 @@ Functions may be `async`. `crescode.t('key')` returns the text in the current la
 
 ```js
 {
+  values: {},                     // what the user typed in your views (views and exports only)
   language: 'en',                 // or 'ja'
   project: { name: 'Auth service' },
   design: {
@@ -59,6 +61,11 @@ Functions may be `async`. `crescode.t('key')` returns the text in the current la
 ```
 
 Make the `id` of anything new with `crypto.randomUUID()`.
+
+## Keep what the user types
+
+Crescode shows each of `fields` as a text box and stores the text for the open project. It comes back as `values[key]`, in `views` and in `exports`.
+See [library-versions](https://github.com/CrescodePlugins/library-versions) for an example. Needs Crescode from December 23, 2026 or later.
 
 ## Limits
 

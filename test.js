@@ -22,7 +22,7 @@ test('texts, plugin.json and main.js fit together', () => {
   assert.deepEqual(Object.keys(ja).sort(), Object.keys(en).sort());
   for (const key of ['name', 'description']) assert.ok(en[key], key);
   const plugin = loadPlugin(__dirname);
-  for (const kind of ['marks', 'exports', 'commands']) {
+  for (const kind of ['views', 'marks', 'exports', 'commands']) {
     for (const item of manifest[kind] ?? []) {
       assert.ok(en[item.label], item.label);
       assert.equal(typeof plugin[kind]?.[item.id], 'function', `${kind}.${item.id}`);
