@@ -51,7 +51,7 @@ crescode.register({
       x, y,                       // ファイルの枠の左上から
       role, returns, notes,
       params: [{ id, name, type, description }],
-      apis: [{ id, name }],
+      apis: [{ id, name, version }],
       checklist: [{ id, text, done }],
       updatedAt,
     }],
@@ -65,7 +65,7 @@ crescode.register({
 ## 入力された値を保存する
 
 `fields` に書いたものは入力欄になり、入力された文字はCrescodeがプロジェクトごとに保存します。`views` と `exports` では、`values[key]` で受け取れます。
-見本は [library-versions](https://github.com/CrescodePlugins/library-versions/blob/main/README.ja.md) です。2026年12月23日以降のCrescodeが必要です。
+2026年12月23日以降のCrescodeが必要です。
 
 ## 決まり
 

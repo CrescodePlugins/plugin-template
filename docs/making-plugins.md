@@ -51,7 +51,7 @@ Functions may be `async`. `crescode.t('key')` returns the text in the current la
       x, y,                       // from the top left of the file's frame
       role, returns, notes,
       params: [{ id, name, type, description }],
-      apis: [{ id, name }],
+      apis: [{ id, name, version }],
       checklist: [{ id, text, done }],
       updatedAt,
     }],
@@ -65,7 +65,7 @@ Make the `id` of anything new with `crypto.randomUUID()`.
 ## Keep what the user types
 
 Crescode shows each of `fields` as a text box and stores the text for the open project. It comes back as `values[key]`, in `views` and in `exports`.
-See [library-versions](https://github.com/CrescodePlugins/library-versions) for an example. Needs Crescode from December 23, 2026 or later.
+Needs Crescode from December 23, 2026 or later.
 
 ## Limits
 
