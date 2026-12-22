@@ -4,8 +4,8 @@
 
 必要なものはNode.js 20以上とPython 3だけです。ほかのインストールはありません。
 
-1. `impact` フォルダをコピーし、名前を変える（小文字の英数字と `-`）
-2. `plugin.json` の `id` をフォルダと同じ名前にする
+1. GitHubの [plugin-template](https://github.com/CrescodePlugins/plugin-template) で「Use this template」を押し、できたリポジトリを手元に取り込む
+2. `plugin.json` の `id` を、ほかと重ならない名前に変える（小文字の英数字と `-`）
 3. `ja.json` と `en.json` の `name` と `description` を変える
 4. `main.js` と `test.js` を書き換える
 5. `node --test` で確かめ、`python3 pack.py` でZIPを作る

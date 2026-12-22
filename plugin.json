@@ -1,0 +1,7 @@
+{
+  "id": "my-plugin",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "marks": [{ "id": "no-purpose", "label": "mark" }],
+  "panel": true
+}

@@ -1,7 +1,0 @@
-{
-  "name": "Impact",
-  "description": "Shows which functions are affected when you change the selected one.",
-  "direct": "Called directly by",
-  "indirect": "Called indirectly by",
-  "none": "No other function calls this one."
-}

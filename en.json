@@ -1,0 +1,6 @@
+{
+  "name": "My plugin",
+  "description": "Marks functions that have no purpose written yet.",
+  "mark": "No purpose",
+  "missing": "Write what this function is for."
+}

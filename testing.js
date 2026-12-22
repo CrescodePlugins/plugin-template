@@ -1,4 +1,4 @@
-// Helpers for testing a plugin without Crescode. See impact/test.js for how to use them.
+// Helpers for testing a plugin without Crescode. See test.js for how to use them.
 const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
 

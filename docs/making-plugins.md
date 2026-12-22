@@ -4,8 +4,8 @@
 
 You need Node.js 20 or later and Python 3. There is nothing else to install.
 
-1. Copy the `impact` folder and rename it (lowercase letters, digits and `-`)
-2. Set `id` in `plugin.json` to the name of the folder
+1. On GitHub, press "Use this template" on [plugin-template](https://github.com/CrescodePlugins/plugin-template), and download your new repository
+2. Change `id` in `plugin.json` to a name no other plugin uses (lowercase letters, digits and `-`)
 3. Change `name` and `description` in `ja.json` and `en.json`
 4. Rewrite `main.js` and `test.js`
 5. Check it with `node --test`, then make the ZIP with `python3 pack.py`
